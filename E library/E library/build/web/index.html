@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <title>E-Library Home</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;600&display=swap" rel="stylesheet" />
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            font-family: 'Roboto', sans-serif;
+            background: linear-gradient(to bottom, #f7f9fc, #e6ecf1);
+            color: #2c3e50;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .top-half {
+            background-color: #34495e;
+            color: white;
+            text-align: center;
+            padding: 80px 20px 60px;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+        }
+
+        .top-half h1 {
+            font-size: 48px;
+            font-weight: 600;
+            margin: 0;
+            letter-spacing: 1.2px;
+        }
+
+        .bottom-half {
+            flex: 1;
+            display: flex;
+            flex-direction: column;
+            padding: 40px 20px;
+            gap: 40px;
+            max-width: 960px;
+            margin: auto;
+            width: 100%;
+        }
+
+        @media (min-width: 768px) {
+            .bottom-half {
+                flex-direction: row;
+                padding: 60px 40px;
+            }
+        }
+
+        .half {
+            flex: 1;
+            background-color: white;
+            border-radius: 12px;
+            box-shadow: 0 6px 15px rgba(0, 0, 0, 0.08);
+            padding: 50px 30px;
+            text-align: center;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            cursor: default;
+        }
+
+        .half:hover {
+            transform: translateY(-6px);
+            box-shadow: 0 12px 25px rgba(0, 0, 0, 0.12);
+        }
+
+        .half h2 {
+            font-size: 28px;
+            font-weight: 600;
+            margin-bottom: 40px;
+            color: #34495e;
+        }
+
+        button {
+            display: block;
+            margin: 0 auto 16px;
+            padding: 14px 30px;
+            font-size: 17px;
+            font-weight: 600;
+            border: none;
+            border-radius: 8px;
+            background-color: #3498db;
+            color: white;
+            cursor: pointer;
+            transition: background-color 0.3s ease, transform 0.2s ease;
+            width: 220px;
+        }
+
+        button:hover {
+            background-color: #2980b9;
+            transform: scale(1.05);
+        }
+
+        button:focus {
+            outline: none;
+            box-shadow: 0 0 0 3px rgba(41, 128, 185, 0.5);
+        }
+    </style>
+</head>
+<body>
+
+    <div class="top-half">
+        <h1>Welcome to the E-Library</h1>
+    </div>
+
+    <div class="bottom-half">
+
+        <!-- Librarian Section -->
+        <div class="half" role="region" aria-label="Librarian section">
+            <h2>Librarian</h2>
+            <button onclick="location.href='librarian_login.jsp'">Login as Librarian</button>
+            <button onclick="location.href='librarian_register.jsp'">Librarian Registration</button>
+        </div>
+
+        <!-- Member Section -->
+        <div class="half" role="region" aria-label="Member section">
+            <h2>Member</h2>
+            <button onclick="location.href='member_login.jsp'">Login as Member</button>
+            <button onclick="location.href='member_register.jsp'">Member Registration</button>
+        </div>
+
+    </div>
+
+</body>
+</html>
